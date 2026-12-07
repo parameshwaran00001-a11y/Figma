@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Eventora</title>
+  <link rel="stylesheet" href="globals.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">EVENTORA</a>
+    <nav class="nav"><a href="index.html">Home</a><a href="events.html">Events</a><a href="index.html#about">About</a></nav>
+    <a href="index.html#contact" class="nav" style="text-decoration:none">Need help?</a>
+  </header>
+
+  <main class="page-wrap" style="padding-top:52px">
+    <div class="eyebrow">Join the celebration</div>
+    <h1 class="section-title">You're one step away!</h1>
+    <p class="section-subtitle">Fill in your details to reserve your spot.</p>
+
+    <div class="form-layout">
+      <form class="form-card" action="success.html" method="get">
+        <div class="form-grid">
+          <div class="form-field"><label for="name">Full Name</label><input id="name" name="name" type="text" placeholder="Enter your full name" required></div>
+          <div class="form-field"><label for="email">Email Address</label><input id="email" name="email" type="email" placeholder="name@example.com" required></div>
+          <div class="form-field"><label for="phone">Phone Number</label><input id="phone" name="phone" type="tel" placeholder="+91 00000 00000" pattern="[0-9+ -]{10,15}" required></div>
+          <div class="form-field"><label for="department">Department</label>
+            <select id="department" name="department" required>
+              <option value="">Select your department</option><option>AIML</option><option>CSE</option><option>ECE</option><option>EEE</option><option>IT</option><option>Mechanical</option><option>Civil</option><option>Other</option>
+            </select>
+          </div>
+          <div class="form-field full"><label for="event">Select Event</label>
+            <select id="event" name="event" required>
+              <option value="">Choose an event</option><option>TECHNOVA</option><option>VIBE FEST</option><option>SKILL LAB</option><option>PLAY ARENA</option>
+            </select>
+          </div>
+        </div>
+        <label class="terms"><input type="checkbox" required> I agree to the event terms and conditions.</label>
+        <button class="btn" type="submit" style="width:100%">Submit Registration</button>
+      </form>
+
+      <aside class="details-card">
+        <div class="eyebrow">Event details</div>
+        <h3>Campus Fest 2026</h3>
+        <div class="detail-label">Date</div><div class="detail-value">December 20, 2026</div>
+        <div class="detail-label">Venue</div><div class="detail-value">College Auditorium</div>
+        <div class="detail-label">Entry</div><div class="detail-value">Registration is free</div>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">© 2026 EVENTORA · Campus Fest</footer>
+  <script>
+    // Preselect an event when the visitor comes from an event card.
+    const chosenEvent = new URLSearchParams(window.location.search).get('event');
+    if (chosenEvent) document.getElementById('event').value = chosenEvent;
+  </script>
+</body>
+</html>

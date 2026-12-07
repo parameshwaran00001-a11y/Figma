@@ -1,0 +1,19 @@
+/* Shared reset and design tokens */
+:root {
+  --purple: #6C4CF1;
+  --purple-dark: #5235D5;
+  --ink: #24213A;
+  --muted: #77738A;
+  --background: #F8F8FC;
+  --white: #FFFFFF;
+  --border: #E7E4F0;
+  --green: #25A56A;
+  --radius: 20px;
+  --shadow: 0 14px 40px rgba(36, 33, 58, 0.08);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Inter, Arial, sans-serif; color: var(--ink); background: var(--background); }
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+button, input, select { font: inherit; }
